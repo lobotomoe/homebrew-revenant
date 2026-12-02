@@ -2,10 +2,10 @@ class Revenant < Formula
   desc "Electronic document signing with ARX CoSign (SOAP/DSS)"
   homepage "https://github.com/lobotomoe/revenant"
   license "Apache-2.0"
-  version "4.3.0"
+  version "4.3.1"
 
   url "https://github.com/lobotomoe/revenant/releases/download/v#{version}/revenant-cli-macos-universal"
-  sha256 "6d4e59bfc277afa7de333ba0c577231c11c9129d1986373a0d4d5f01e3e5b277"
+  sha256 "fb52575b0d0af1c08867ae1c71500c0cbd3d0ac0f233bf4f4e92dd91bd0696f5"
 
   depends_on :macos
 
